@@ -1,0 +1,6 @@
+{
+  "name": "Испанский A1-A2: Карточки и Ударения",
+  "description": "Интерактивное приложение для изучения 50 испанских слов A1-A2 с карточками, аудио и играми на испанские ударения.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
